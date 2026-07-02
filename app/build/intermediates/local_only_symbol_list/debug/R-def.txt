@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+id addFragment
+id bottom_navigation
+id buttonSave
+id editContent
+id editTitle
+id listFragment
+id nav_graph
+id nav_host_fragment
+id recyclerView
+id textContent
+id textEmpty
+id textTitle
+layout activity_main
+layout fragment_add
+layout fragment_list
+layout item_note
+menu bottom_nav_menu
+navigation nav_graph
+string app_name
+style Theme.MyNotes

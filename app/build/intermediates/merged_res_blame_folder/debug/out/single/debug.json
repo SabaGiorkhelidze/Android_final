@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/layout_item_note.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/layout/item_note.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/navigation_nav_graph.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/layout_fragment_list.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/layout/fragment_list.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/layout_fragment_add.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/layout/fragment_add.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-merged_res-52:/layout_activity_main.xml.flat",
+        "source": "com.example.mynotes.app-main-54:/layout/activity_main.xml"
+    }
+]
